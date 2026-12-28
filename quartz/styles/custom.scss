@@ -184,3 +184,145 @@ h4, h5, h6 {
 .folder-container div > a {
     font-size: 1.3rem !important;
 }
+
+/* ==========================================
+   ITS WOTC Infobox - Quartz v5
+   ========================================== */
+
+article blockquote.callout[data-callout="infobox"] {
+  --callout-color: transparent;
+  --callout-background: transparent;
+
+  float: right;
+  width: 260px;
+  max-width: 40%;
+  margin: 0 0 1rem 0.75rem !important;
+  padding: 0px !important;
+
+  /* ITS outer border */
+  border: 1px solid rgba(193, 67, 67, 0.65) !important;
+  border-inline-start: 1px solid rgba(193, 67, 67, 0.65) !important;
+  border-radius: 2px !important;
+
+  background: var(--light) !important;
+  box-shadow: none !important;
+}
+
+/* Hide Quartz callout title */
+article blockquote.callout[data-callout="infobox"] > .callout-title {
+  display: none !important;
+}
+
+/* Inner content */
+article blockquote.callout[data-callout="infobox"] > .callout-content {
+  display: block;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+/* Images */
+article blockquote.callout[data-callout="infobox"] img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 0;
+}
+
+/* Section headings - Details, Stats, etc. */
+article blockquote.callout[data-callout="infobox"] .callout-content h1,
+article blockquote.callout[data-callout="infobox"] .callout-content h2,
+article blockquote.callout[data-callout="infobox"] .callout-content h3,
+article blockquote.callout[data-callout="infobox"] .callout-content h4,
+article blockquote.callout[data-callout="infobox"] .callout-content h5,
+article blockquote.callout[data-callout="infobox"] .callout-content h6 {
+  display: block;
+  width: 100%;
+  margin: 0 !important;
+  padding: 4px 2px !important;
+
+  font-family: "Draconis", serif !important;
+  font-size: 1.1rem !important;
+  font-weight: 400;
+  text-align: center;
+
+  color: var(--wotc-heading) !important;
+  background: #101114 !important;
+
+  border: none !important;
+  border-bottom: 3px solid var(--wotc-heading) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Tables */
+article blockquote.callout[data-callout="infobox"] table {
+  width: 100%;
+  margin: 0 !important;
+  padding: 0;
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+  table-layout: auto;
+  font-size: 0.9rem;
+}
+
+/* Remove default Quartz cell styling */
+article blockquote.callout[data-callout="infobox"] th,
+article blockquote.callout[data-callout="infobox"] td {
+  padding: 5px !important;
+  border: none !important;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Table headers */
+article blockquote.callout[data-callout="infobox"] th {
+  background: #692525 !important;
+  color: #f5e8dc !important;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(193, 67, 67, 0.7) !important;
+}
+
+/* Alternating full-width rows */
+article blockquote.callout[data-callout="infobox"] tbody tr:nth-child(odd) {
+  background: #171a20 !important;
+}
+
+article blockquote.callout[data-callout="infobox"] tbody tr:nth-child(even) {
+  background: #20242c !important;
+}
+
+/* First column emphasis */
+article blockquote.callout[data-callout="infobox"] td:first-child {
+  font-weight: 600;
+}
+
+/* Paragraph spacing */
+article blockquote.callout[data-callout="infobox"] p {
+  margin: 0 !important;
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+  article blockquote.callout[data-callout="infobox"] {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 1rem 0 !important;
+  }
+}
+
+/* Leave breathing room between heading rules and floated infoboxes */
+article h2 {
+  max-width: 60%;
+}
+
+/* Hide Quartz heading anchor icons inside infoboxes */
+article blockquote.callout[data-callout="infobox"]
+.callout-content :is(h1, h2, h3, h4, h5, h6) > a[href^="#"] {
+  display: none !important;
+}
+
