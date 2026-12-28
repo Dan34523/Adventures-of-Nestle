@@ -1,15 +1,17 @@
 ---
 tags: [npc]
-status: alive
-location: Solistaire
 ---
 
 > [!infobox]
-> **Name** | Sir Seesbury Halfbord
-> ---|---
-> **Role** | Captain of the City Guard
-> **Location** | [[Solistaire]]
-> **Status** | Alive
+> ###### Details
+> | Name | Sir Seesbury Halfbord |
+> | ---- | ---- |
+> | Gender | Male |
+> | Age |  |
+> | Race |  |
+> | Location | [[Solistaire]] |
+> | Occupation | Captain of the City Guard |
+> | Status | Alive |
 
 ## Overview
 Met the party at the barracks gatehouse when they arrived in Solistaire escorting Beronay soldier armour looted from bandits. Explained the real threat: coordinated bandit attacks on Beronay soldier platoons along the Aloraxia-Beronay road (the route most nobility use for the Marriage Mart), and that he can't spare his own men, who are needed for Marriage Mart security.

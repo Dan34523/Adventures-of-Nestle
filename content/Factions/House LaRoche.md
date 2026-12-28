@@ -3,11 +3,12 @@ tags: [faction]
 ---
 
 > [!infobox]
-> **Name** | House LaRoche
-> ---|---
-> **Leader** | The Imperatrix of Aloraxia
-> **Base** | Ankh'Orel, capital of [[Regions and Nations#Empire of Aloraxia|Aloraxia]]
-> **Goal** | Maintain Imperial power through the succession crisis
+> ###### Details
+> | Name | House LaRoche |
+> | ---- | ---- |
+> | Leader | The Imperatrix of Aloraxia |
+> | Base | Ankh'Orel, capital of [[Empire of Aloraxia]] |
+> | Goal | Maintain Imperial power through the succession crisis |
 
 ## Overview
 The Imperial Family of Aloraxia. **Prince Rico LaRoche** was Archprince and heir until the Imperatrix "miraculously" recovered a long-lost son, **Venus LaRoche**, who usurped the title, leaving the Imperial court divided into bickering factions. Rico appears to have accepted the demotion, for now.

@@ -1,12 +1,13 @@
 ---
 tags: [location]
-region: The Underdark
 ---
+
 > [!infobox]
-> **Name** | The Underdark / Tier Breche
-> ---|---
-> **Type** | Subterranean drow homeland / arcane academy
-> **Notable Resident** | [[Za'rek]] (formerly)
+> ###### Details
+> | Name | The Underdark |
+> | ---- | ---- |
+> | Type | Subterranean drow homeland |
+> | Notable Resident | [[Za'rek]] (formerly) |
 
 ## Description
 Home of the drow, ruled by fear, hierarchy, and the worship of **[[Lolth]]**. Male drow of lower status are frequently sold into slavery rather than raised.

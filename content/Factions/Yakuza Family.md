@@ -1,14 +1,14 @@
 ---
-tags:
-  - faction
+tags: [faction]
 ---
 
 > [!infobox]
-> **Name** | Yakuza Family
-> ---|---
-> **Leader** | [[Apex]]
-> **Base** | Unknown
-> **Goal** | Making riches
+> ###### Details
+> | Name | Yakuza Family |
+> | ---- | ---- |
+> | Leader | [[Apex]] |
+> | Base | Unknown |
+> | Goal | Making riches |
 
 ## Overview
 Apex's covert mafia-esque operation. Secured protection money from businesses in [[Solistaire]].

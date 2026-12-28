@@ -1,30 +1,32 @@
----
-tags: [session]
-session_number: 3
----
-
 # Session 03 - New Employer, New Enemies
 
 ## Quick Recap
-The party returns to Wilheim, confronts the church, meets a would-be thief, and takes a new job escorting a caravan to [[Solistaire]] - which is ambushed by bandits on the road.
+The party returns to Wilheim with two chests of loot, settles accounts with the church, meets a would-be thief, and takes a new job escorting a caravan to [[Solistaire]] - which is ambushed by bandits on the road.
 
 ## Key Events
-- Return to [[Wilheim]] with the dungeon loot. [[Neander Tol]] welcomes them back and gives Precious's pet goblin his name: **Joblin**.
-- [[Morrigan]], [[Althea]], and [[Zeal Cross]] confront **[[Aethswold Telemon]]** and **[[Ria Nostakis]]** about Harla, while Zeal secretly searches a hidden hatch behind the altar (finds a holy book, ornaments, a potion, and a bloody whip).
-- **[[Apex]]** ("the Badest Chief") sneaks into the rebuilt [[The Hag's Mole]] invisible to rob the party - caught by Za'rek's Faerie Fire, laughed off, sent packing.
-- **[[Reginald Applesby]]** hires [[Zeal Cross]] and [[Apex]] to scout ahead of his caravan to [[Solistaire]] for the Marriage Mart.
-- On the road: an armed patrol turns out to be **[[The Brass Clan|bandits]]** in stolen Beronay armour. The party wins the fight decisively.
+- **The return.** The party come back at sunset with two chests. The townsfolk cannot believe they survived. Castellan **[[Neander Tol]]** greets them, notices [[Precious]] still has a goblin held against her chest, and the party name him **Joblin the Unemployed Goblin**. Neander puts them up in the rebuilt [[The Hag's Mole]] and tells them to settle their business in the morning.
+- **Errands.** They split. [[Morrigan]], [[Althea]] and [[Zeal Cross]] go to the church to confront [[Aethswold Telemon]] and [[Ria Nostakis]] and to investigate the hatch behind the altar; [[Za'rek]], [[Precious]] and [[Tuff]] stay to open the chests.
+- Precious cannot open them, so Tuff rips them open: stacks of gold and silver, gemstones and a potion. They consider keeping it for themselves and decide to share it with the others at the inn.
+- **The church.** Morrigan and Althea keep Telemon and Ria talking while Zeal sneaks to the hatch. Morrigan tells Telemon that his other Acolyte, Harla, worked with a cultist to attack the town - a cultist who had visited the church before. Telemon recalls a man from the **[[Stryxa Centenary]]**, intrigued by the Martyress, who spoke to both Harla and Ria; Ria remembers him too. Telemon is stunned to learn the party spared Harla and let her go.
+- That shock gives Zeal his opening. He opens the hatch silently: a storage compartment holding a holy book, silver religious ornaments, a potion and a bloody whip. He takes the potion and the whip, closes it, and is nearly caught by the cleric; [[Althea]] draws attention to herself so he can slip out.
+- **The Angel Eyes.** Althea asks Telemon about "evolution" and "the eye". He retells the story of the **[[The Angel Eye|Angel Eyes]]**: magical superweapons created during [[Diopheosis and the Chroma Queen|Diopheosis]] that let mortals wield the power of the Gods. Most were destroyed in the Wizard War that followed, but he wonders aloud whether any still exist, and what that says about the cultists.
+- **The Badest Chief.** A lone tiefling reaches the north gate by the Market Square, tells the guards to fuck off, then charms one and introduces himself as "the Badest Chief". He is pointed at the Hag's Mole and told to do business in the morning. He does not go straight there. He watches a dwarven couple running a jewellery stand lock their unsold pieces in a chest for the night, turns invisible, picks the lock, and takes the lot. Then he follows a light in the inn's window.
+- **Apex.** At the table the party count out the fortune and argue over the split. [[Morrigan]]'s Detect Magic finds the potion mildly magical and something stronger in **[[Althea]]'s bag**, and she says nothing. Precious and Althea hear the door and footsteps; [[Za'rek]]'s Faerie Fire strips the invisibility, and the intruder introduces himself awkwardly as "Apex". He claims he came for a drink, is obviously lying, and is told to fuck off after the party consider killing him.
+- **Before dawn.** Za'rek wakes from his trance to a bar full of families and a guardsman manning it. He buys butter for a silver piece and gets eight copper in change, then pays the blacksmith to forge the copper coins into wire, two coins for the labour. The commotion outside is the first caravan of traders and families leaving Wilheim now the roads are safe.
+- **Hired.** An hour past dawn, **[[Reginald Applesby]]** knocks on Zeal's door and then Apex's, offering a scouting contract for the second caravan to [[Solistaire]]: ride a few miles ahead and protect the wagons behind. Both accept and agree to meet at his carriage by the south gate in two hours. Asked why him, each is told that tales of his exploits are told far and wide - the same speech, word for word, to both.
+- **Preparations.** Za'rek collects his wire; Zeal trades his old scimitar for 20gp and Tuff trades his old Great Axe, haggling 20gp up to 23gp. Althea and Morrigan are recovered and ready. [[Precious]] returns to [[Edgar Elwyn]]'s shop, is given the **[[Notable Items and Equipment#Sylvan Sunsmile|Sylvan Sunsmile]]** - a technicolour-stemmed, glass-petalled flower his family brought from the Feywild after the Wizard War - and promises to bring it back one day; he promises to wait.
+- **The granny.** Apex follows a child pickpocket to a flat above a terraced shop, delivers his rehearsed speech to the stairs, and meets **[[Granny]]**, who runs the child-thief network, and who offers to work with him and share her black market contacts in Solistaire. He agrees.
+- **Departure.** Neander offers to sell the party the pillow-wagon at a discount; they talk him into giving it away free on condition they collect it themselves. Tuff and Donkey drag it to the front of the caravan while the party, now with Apex, rides ahead to scout.
+- **The "soldiers".** A fallen tree is dragged aside. Further on, four men in Beronay uniform order the party to halt, claiming to be hunting monsters on the trade routes and there to keep travellers safe. The leader is abrasive and threatens the party's tieflings. One soldier slits the wagon's canvas open and finds Morrigan inside. The leader demands to search them; Althea notices the uniforms are bloody and stitched, sees through the story and tells them to walk away. He backs off, then signals the hidden bandits.
+- **The ambush.** Zeal trades blows with the leader, Steel Eater landing repeatedly. Za'rek incinerates the leader's body and blows his head off, then does the same to the bandit [[Precious]] beats down. A pistol crossbow bolt misses Apex; he answers with a Fire Bolt, and Joblin leaps out of the wagon's tear and kills that bandit. A bandit crawls in the back and cuts Morrigan; she crawls away and melts his face with an acidic Sorcerous Burst. Tuff leaps from the driver's seat, cleaves two bandits in one swing and compels a third into a duel with Althea, which Althea, Joblin and Za'rek all join. Zeal dives into the wagon to save Morrigan and stabs a pillow instead; Precious lands an elbow drop that crushes the bandit's head like a watermelon. The last bandit dies of a heart attack mid-swing, and Tuff brings his axe down on him anyway.
 
 ## NPCs Encountered
-- [[Neander Tol]] · [[Aethswold Telemon]] · [[Ria Nostakis]] · [[Apex]] *(joins)* · [[Reginald Applesby]] · [[Edgar Ilwyn]]
+- [[Aethswold Telemon]] · [[Ria Nostakis]] · [[Neander Tol]] · [[Reginald Applesby]] · [[Edgar Elwyn]] · [[Granny]] · [[Apex]] *(joins)*
 
 ## Locations Visited
 - [[Wilheim]] · [[The Hag's Mole]] · the road to [[Solistaire]]
 
 ## Loot & Rewards
-- The **[[Notable Items and Equipment#Sylvan Sunsmile|Sylvan Sunsmile]]**, lent to Precious by Edgar Ilwyn.
-- Copper wire (Za'rek, from melted-down coins - for a personal project).
-- Bandit gold, weapons, and armour after the ambush.
-
-## Open Threads for Next Time
-- Who are these bandits, and why are they wearing stolen Beronay uniforms?
+- Two chests of gold and silver coins, gemstones and a potion
+- [[Notable Items and Equipment#Sylvan Sunsmile|Sylvan Sunsmile]], lent to Precious by Edgar Elwyn
+- Bandit gold, weapons and armour after the ambush

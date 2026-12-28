@@ -1,17 +1,19 @@
 ---
-tags: [location, dungeon]
-region: Wilheim
+tags: [location]
 ---
 
 > [!infobox]
-> **Name** | The Wilheim Mine
-> ---|---
-> **Type** | Disused mineshaft / dungeon
-> **Region** | Outside [[Wilheim]] (via the Goatpass shortcut)
-> **Controlled By** | *Cleared* - formerly the [[Cult of the Chroma Queen]] and allied goblins
+> ###### Details
+> | Name | The Wilheim Mine |
+> | ---- | ---- |
+> | Type | Disused mineshaft / dungeon |
+> | Region | Outside [[Wilheim]] (via the Goatpass shortcut) |
+> | Controlled By | *Cleared* - formerly the [[Cult of the Chroma Queen]] and allied goblins |
 
 ## Description
 A disused mineshaft that became the base for a goblin tribe working with the [[Cult of the Chroma Queen]]. Entrance guarded by goblins around a campfire; inside were prisoner cells (holding [[Aethswold Telemon]] and other townsfolk), a First Cavern goblin camp, a Main Corridor with four branching rooms, and a Final Cavern where the ritual took place.
+
+Reached by the main road or, as the party found, by the Goatpass - a goat track through the forest that comes out at a guarded side entrance. The entrance tunnel's support beams carry writing in blood: Infernal words for Rebirth, Excess and Evolution, Celestial words for Sacrifice, Purification and Angel, and one sentence in Undercommon apologising for trespassing in [[Lolth]]'s "sunless web".
 
 ### Main Corridor Rooms
 - **Crystal Room** - a purple **Abjuration Crystal** (blocking [[Lolth]]'s influence) guarding four treasure chests behind a magic barrier.

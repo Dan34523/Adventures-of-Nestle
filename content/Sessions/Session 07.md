@@ -1,8 +1,3 @@
----
-tags: [session]
-session_number: 7
----
-
 # Session 07 - Braelex's Truth
 
 ## Quick Recap
@@ -20,8 +15,3 @@ Braelex reveals his true nature and gets closure; the party collects their bandi
 ## Locations Visited
 - [[Ruins of Morrowalk]] *(aftermath)* · [[Solistaire]]
 
-## Quotes & Moments
-> Braelex's confrontation, then his quiet thanks - the emotional high point of the campaign so far.
-
-## Open Threads for Next Time
-- The Ball of the Earth Father - first real look at Beronay high society.

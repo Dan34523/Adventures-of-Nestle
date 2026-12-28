@@ -1,33 +1,51 @@
----
-tags: [session]
-session_number: 6
----
-
 # Session 06 - The Brass Clan Falls
 
 ## Quick Recap
-The party meets **[[Tarhun Turneron]]**, rescues a church under attack, and wipes out the [[The Brass Clan|Brass Clan]] at the [[Ruins of Morrowalk]] - where Zeal finally gets his revenge.
+[[Tarhun Turneron]] joins the party, a Silent Lady church is rescued from disguised bandits, and the [[The Brass Clan|Brass Clan]] is destroyed at the [[Ruins of Morrowalk]] - where [[Zeal Cross|Zeal]] finally gets his revenge, and [[Braelex]] asks what happened to his child.
 
 ## Key Events
-- **[[Tarhun Turneron]]**, a homeless Bronze Dragonborn veteran, joins the party - hired, he claims, by "a tall woman in Monk's robes" (assumed to be [[Precious]], who is off-page for most of this session).
-- The party finds the **[[Roadside Church of the Silent Lady]]** under attack by disguised bandits and breaks it up, rescuing farmfolk and capturing informants **[[Sij]]** and **[[Biffbil Stew]]**.
-- Guided by Biffbil Stew to the **[[Ruins of Morrowalk]]**. [[Zeal Cross]] sneaks in (helped, unexpectedly, by a disguised **[[Braelex]]**) to poison the bandits' ale supply and free the goldhouse prisoners.
-- Full assault on the ruins: **[[Rodrick Brass]]** and his mage are killed. Zeal recognises Rodrick as the man who destroyed his childhood village and the [[Cross Seekers]], and finishes him personally with Motion-Weaver.
-- A hooded female Drow is spotted looting the upstairs armoury before teleporting away, mentioning an unnamed "mistress."
+- **The barge.** Back from shopping, the party find their payment from Applesby poured into the Bag of Holding by [[Morrigan]], who has tied it too tightly to open. A knock brings the Orc bargekeep holding the wolf pup, with [[Joblin]] beside an exceptionally large, filthy and naked Bronze Dragonborn.
+- The bargekeep explains that [[Precious]] collected the wagon and parked it on the dock with Adonkey safe inside, and left instructions to deliver Joblin and the wolf pup. She does not know where Precious is. [[Zeal Cross|Zeal]] tries to question Joblin and confirms the language barrier runs both ways.
+- **[[Tarhun Turneron]]** introduces himself: a homeless veteran hired by a tall woman in monk's robes and hand wraps to help destroy the bandit clan, in exchange for a share of the treasure and a mud bath from the party. The party assume Precious hired him, accept him and his pet rat Tesco, and decide to leave the city in daylight.
+- **Departure.** The next morning Adonkey is in the wagon and Precious is still missing. Joblin hands over a note: "I expect bandit heads and a ball invitation by the time I'm back." It is the first proof the party has that Precious can write.
+- **The church attack.** Half a day down the southern road they find the [[Roadside Church of the Silent Lady]] again, this time under a plume of black smoke. The wolf pup scouts and reports nine farmfolk against the rear wall and men in Beronay armour dragging a woman to a tree stump, demanding to know where the gold is hidden.
+- The party argue about whether the armoured men might be real soldiers and the farmfolk the bandits. Tarhun, tired of the debate, walks around the church and crushes the first bandit's skull with his warhammer; [[Za'rek]] follows on the other side and greases the ground under the men at the stump. The rest of the party pile in.
+- Zeal's crossbow bolt skims a bandit's cheek, and the man's wild swing nicks Za'rek. Joblin tries to join in and cannot keep up on his short legs. [[Tuff]] throws a hand axe and misses; [[Althea]] bursts a bandit's brain; Morrigan's Sorcerous Bursts soften another before Tarhun crushes his head. Za'rek chooses not to ignite the grease with the captive woman still inside it, and Althea sends the wolf pup to fetch a stick to free her. Joblin stabs a downed bandit and Zeal finishes him.
+- The bandit leader wishes his last man Sij luck, drinks a Potion of Levitation and starts floating away. Tuff's hand axe embeds in his backside, and Tarhun's lightning beam kills him in the air.
+- **Sij.** Za'rek drops the last bandit with a Magic Missile up the backside, leaving him with permanent haemorrhoids. Sij first claims to be a soldier, which Althea immediately disbelieves, then comes clean once shown his floating boss: a new hire of the **Brass Clan**, a new bandit gang recruiting from the villages and raiding for gold and slaves for a "business partner". The clan outnumbers the party; Sij is literate but cannot count beyond his fingers. Za'rek turns his information into a makeshift map.
+- **The priestess and Biffbil.** Za'rek unties the woman at the stump and confirms she is a farmfolk. A priestess of the Silent Lady thanks the party and explains that the village helped a group of soldiers hunt bandits the day before and took today's men for the same soldiers, unaware they were bandits in disguise. One of their own, a gnome named **[[Biffbil Stew]]**, guided those soldiers to a ruined fortress in the woods and hid in a bush when the killing started. He agrees to guide the party there.
+- Tuff puts Zeal on his shoulders to loot the floating leader and finds written orders from **[[Rodrick Brass]]**. The party rest, then collect the bandits' heads, preserve them with frost magic, and Tarhun strings them into a bandolier. They leave Sij alive in the grease for the farmfolk to deal with.
+- **The Ruins of Morrowalk.** Biffbil leads them an hour and a half to a hill above the ruins. The party take turns trying to roll him down it, and he decides not to question their culture. Zeal climbs first and sees the ruins but little detail; Althea climbs next and picks out the ale wagon the bandits are drinking from, three poorly built wooden buildings, and more. The rest join them.
+- Za'rek counts roughly forty bandits, all in Beronay armour. A plank in the nearest shack is being kicked from inside, which he takes for prisoners. Sentries on the roofs are distracted by a dog fight in the courtyard.
+- **The plan.** Zeal still carries the Drider poison, so the party settle on poisoning the ale first and blowing up the wagon if that fails. Zeal goes in alone under invisibility, Morrigan holding the spell.
+- **Braelex in the ruins.** Zeal reaches the walls, hears the prisoners trying to escape, climbs the ruin walls and crosses the broken gangway to the ale wagon, where he almost slips. A bandit comes to investigate, comments on his poor landing and lifts his visor: it is **[[Braelex]]**, disguised in bandit armour. Braelex is there for his baby and offers a deal - he distributes the poisoned ale, Zeal gets him into the goldhouse to question the prisoners. He also says there are 38 bandits in the ruins, not counting "the Drow". Zeal agrees, poisons the wagon, and Braelex starts handing out ale.
+- **The goldhouse.** Braelex heads for the goldhouse and Zeal follows. A bandit blunders into Zeal, Morrigan's concentration breaks under the strain, and the invisibility drops. Braelex grabs him, claims to be returning a prisoner to the cells, and bluffs two sentries into opening the goldhouse. Zeal is chained to a ceiling bar beside four slaves; Braelex mouths "sorry" as the door shuts.
+- Zeal climbs to the ceiling to work himself free, which loosens Steel Eater from its sheath. A human woman prisoner grabs the sword and fails to cut the chains; a very dramatic purple tiefling takes it, cuts Zeal free, frees the others and hands the sword back. Za'rek Messages Zeal, who reports he cannot leave by the front without raising the alarm.
+- **The explosion.** The party resort to the second plan. Althea's Eldritch Blast shatters the ale barrel and Morrigan's fire Sorcerous Burst ignites the spill; the wagon goes up, incinerating the nearest bandits and blowing apart the bunkhouse beside it. The prisoners escape through a broken plank into the woods.
+- **The assault.** The party run down the hill. Zeal bursts out of the goldhouse and slashes a sentry's back while Tarhun scales the wall and crushes the other's skull. Morrigan transforms, flies over the wall and Witch Bolts a bandit almost to death; Zeal finishes him. Za'rek climbs the wall and attacks before being set on by a bandit, whose swings he avoids.
+- A bodyguard, a large human man and a small woman in long robes come out of the far building: **[[Rodrick Brass]]** and his mage. Zeal recognises Rodrick from the night his village burned and swears revenge. Rodrick orders the mage to deal with them.
+- Tarhun carves through the courtyard. Morrigan flies higher for a clear view and puts a poisonous Sorcerous Burst at the mage, who bats it aside and answers with a Fire Bolt that burns her. Althea scales the wall; Tuff runs straight through the wall of the shack.
+- Morrigan's divine mental attack and Althea's psychic attack both hit the mage, who resists Althea's. Tuff lands a Divine Smite in Rodrick's side and knocks him down; Rodrick rises and attacks, and Tuff blocks. Reinforcements slip on Za'rek's Grease, and he ignites it with a Fire Bolt, incinerating two while the third reaches Zeal.
+- **Morrigan and Za'rek fall.** The mage's Ice Knife takes Morrigan in the stomach and shatters, slicing Za'rek, Zeal and Morrigan herself. Her wings vanish with her divine magic and she falls unconscious, bleeding heavily. Za'rek tries to grease the ground under the mage and is Counterspelled. Tarhun brings his warhammer down and the mage catches it one-handed, then Thunderwaves him and Za'rek; Tarhun endures it, and Za'rek is thrown into the stone wall and knocked out.
+- **Zeal kills the mage.** Zeal sets his revenge aside and charges her. Motion-Weaver speeds him with every strike until he is cutting her to ribbons faster than she can react.
+- **Rodrick.** Tarhun turns on Rodrick and Tuff, and the three batter each other: Tuff blocking with his shield, Tarhun tanking hits on his bronze scales and rage. Althea drags Morrigan clear and heals her back to consciousness at the cost of her own strength; Morrigan pays it forward with her Healing Hands, amplified by the Bracers of Well-Being, and the wolf pup drags Za'rek behind a pillar. Za'rek comes round.
+- Rodrick, badly worn down, never sees Zeal coming. The flurry of Motion-Weaver slashes brings him to his knees, and the acid blade of Steel Eater takes his head.
+- **The fortress.** Tuff, Tarhun and Morrigan re-enter the goldhouse and find the prisoners gone, and boxes of gold, silver, gems, valuables and scrolls of magic. Za'rek, Althea and Zeal search the two-storey building: on the ground floor an armoury of weapons and stolen Beronay armour, and upstairs Za'rek's wand finds magic. A hooded figure by a table lowers her hood: a female Drow, who studies Zeal and Althea but never meets Za'rek's eyes, says her mistress would find this most interesting, and vanishes in a puff of smoke with a scroll. The wand finds nothing left - she teleported.
+- **Braelex asks.** Back in the courtyard, Braelex walks up to Zeal with his helmet off and asks why he can smell his baby on Steel Eater. Zeal says he does not know what happened to his child. Braelex catches the lie and asks again; Zeal blames the goblins. Braelex's breath begins to smell of sulphur, his eyes flash amber, and he asks one last time.
 
-## NPCs Encountered
-- [[Tarhun Turneron]] *(joins)* · [[Sij]] · [[Biffbil Stew]] · [[Rodrick Brass]] *(killed)* · [[Braelex]]
+## NPCs Encountered / Mentioned
+- [[Tarhun Turneron]] *(joins)* · the Orc bargekeep · [[Sij]] · the Silent Lady priestess · [[Biffbil Stew]] · [[Braelex]] · [[Rodrick Brass]] *(killed)* · Rodrick's mage *(killed)* · the hooded Drow woman · the purple tiefling prisoner
 
 ## Locations Visited
-- [[Solistaire]] · [[Roadside Church of the Silent Lady]] · [[Ruins of Morrowalk]]
+- [[Solistaire]] · the barge on the River Solis · [[Roadside Church of the Silent Lady]] · [[Ruins of Morrowalk]]
 
 ## Loot & Rewards
-- Proof of the bandit leaders' deaths, owed to [[Sir Seesbury Halfbord]].
-- Assorted bandit loot from the ruins.
-
-## Quotes & Moments
-> "I expect bandit heads and a ball invitation by the time I'm back." - Precious's note.
+- Gold, silver, gems, valuables and scrolls of magic from the goldhouse.
+- Stolen Beronay armour and weapons from the ruins' armoury.
+- A bandolier of bandit heads, preserved with frost magic, as proof for [[Sir Seesbury Halfbord]].
+- Zeal's payment plan on [[Notable Items and Equipment#Motion-Weaver|Motion-Weaver]] continues.
 
 ## Open Threads for Next Time
 - Who is the hooded Drow woman, and who is her mistress?
-- Why was Braelex disguised as a bandit prisoner?
+- Who is the Brass Clan's "business partner", buying their gold and slaves?
+- What happened to Sij after the party left him with the farmfolk?

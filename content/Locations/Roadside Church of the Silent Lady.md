@@ -1,13 +1,14 @@
 ---
 tags: [location]
-region: Kingdom of Beronay
 ---
+
 > [!infobox]
-> **Name** | Church of the Silent Lady *(roadside)*
-> ---|---
-> **Type** | Church
-> **Region** | On the road between [[Wilheim]] and [[Solistaire]]
-> **Controlled By** | Local farmfolk congregation
+> ###### Details
+> | Name | Church of the Silent Lady *(roadside)* |
+> | ---- | ---- |
+> | Type | Church |
+> | Region | On the road between [[Wilheim]] and [[Solistaire]] |
+> | Controlled By | Local farmfolk congregation |
 
 ## Description
 A small roadside church passed twice by the party - once peacefully on the way to Solistaire, once under attack by disguised **[[The Brass Clan]]** bandits on the way back, who were rounding up and executing farmfolk over hidden gold. The party (plus [[Tarhun Turneron]]) broke up the attack, rescued the farmfolk, and interrogated the survivors ([[Sij]], [[Biffbil Stew]]) here before pushing on to the [[Ruins of Morrowalk]].

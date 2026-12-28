@@ -1,30 +1,44 @@
----
-tags: [session]
-session_number: 5
----
-
 # Session 05 - The Road to Solistaire
 
 ## Quick Recap
-Backstories around the campfire, an uncomfortable run-in with Aloraxian royalty, and the party finally reaches [[Solistaire]].
+The last stretch of the road: a Drider corpse to explain, fireside backstories, an Imperial carriage and a Prince who knows [[Althea]], and the party's arrival in [[Solistaire]] - where two employers and a shopping trip await.
 
 ## Key Events
-- [[Pier]] catches up with the caravan to deliver croissants and gossip about the **Marriage Mart** - nine balls for the nine Gods, to find **[[Princess Sphene]]** a husband.
-- Fireside backstories: [[Morrigan]] reveals her history with the [[Church of the Martyress]] and her missing eye; [[Za'rek]] reveals the Lolth dream and Drider attack; [[Zeal Cross]] shares the fall of the [[Cross Seekers]]; **[[Althea]] reveals she has no memories from before joining the Church of the Silent Lady six months ago**, despite appearing to be around 25.
-- A House LaRoche carriage breaks down on the road; [[Tuff]] and [[Precious]] help fix it. A mysterious noble (believed to be **[[Prince Rico LaRoche]]**) inspects the red veins on [[Althea]]'s neck and tells her to "enjoy the festivities."
-- The party arrives at [[Solistaire]], passes gatehouse inspection, and is hired by **[[Sir Seesbury Halfbord]]** to hunt down the bandit leaders responsible for the road attacks - the **[[The Brass Clan|Brass Clan]]** - in exchange for a reward and a Marriage Mart ball invitation.
-- **[[Reginald Applesby]]** hires the party as his entourage for the Ball of the Earth Father, in exchange for paying for their outfits.
-- Shopping spree: [[Precious]] buys the **Barrier Coronet**; [[Zeal Cross]] buys vambraces and puts a deposit down on **Motion-Weaver**; [[Za'rek]] buys a **Wand of Detect Magic**.
+- **The morning after.** A woman's scream announces the mutilated Drider body in the camp. A crowd gathers and [[Reginald Applesby]] asks what happened; [[Za'rek]] stays quiet and lets the others explain. Applesby is impressed and promises an extra reward. He also reassigns [[Apex]] to guard the back of the caravan, since a stranger was able to join from the rear the previous day - with a look at a still-sleeping [[Braelex]] by the party's fire.
+- **Breakfast.** [[Tuff]] cooks the smoked venison. The smell wakes Braelex, and [[Zeal Cross|Zeal]] hands him a plate over Za'rek's objection. The two talk briefly about where Zeal learned to hunt, and the caravan sets off, the party riding a mile ahead as security.
+- **Croissants and gossip.** The road leaves the forest for hills, meadows and farmland, passing a [[Roadside Church of the Silent Lady]]. [[Pier]] rides up with fresh croissants for his "heroes", and Braelex appears to help eat them. Pier asks whether the party have accommodation in Solistaire and, hearing they do not, warns that the inns will be full for the festivities: the King of Beronay has invited dignitaries and suitors from across the continent to the **Marriage Mart**, a season of grand balls to find a match for **[[Princess Sphene]]**. Pier also tells the story of losing his love Annette to his evil cousin Armand the Butcher, and asks whether any of them are spoken for. Morrigan has been a nun all her life; Precious has never been spoken for but has "moaned and groaned" more times than she can count; Za'rek says he is escaping a toxic, controlling woman; Tuff does not follow the question but can officiate weddings; Zeal has never had a partner; Althea has no idea what any of them are talking about. Morrigan concludes that they are all depressingly single.
+- Braelex says he is not going to Solistaire, since he still has his baby to find. He asks Zeal whether he will go back to his huntsman father once all this is done, and Zeal says he has nothing to go back to. Braelex remarks on the party's magical gear; they do not trust him enough to let him look closely. Pier takes him back to the main caravan.
+- **Fireside backstories.** The next morning, in the pillow-wagon, [[Althea]] points out that after everything they have been through they still know very little about each other. [[Morrigan]] goes first: dropped at the [[Church of the Martyress]] as a baby and raised there, and her eye taken by the church during a ritual to promote her from Acolyte. The torture and the theft disillusioned her, and she left. Za'rek, trying to link her to Lolth's demand, asks whether her eye was ever called an "Angel Eye"; she denies it.
+- Za'rek is pressed next and admits the dream: Lolth, the Demon Queen of Spiders, and the Drider sent to drag him back to the Underdark. He was from the Underdark, trained at its magical academy to read the signs of Lolth, until he was shown something that forced him to flee to the surface.
+- Zeal shares that he is a Cthonic Tiefling, a rarer subspecies, and that his father was a treasure hunter among the [[Cross Seekers]]. Their riches built a village for their families, until poachers and slavers attacked, slaughtering and enslaving and cutting the horns from tieflings. Zeal escaped and begged the neighbouring towns for aid; nobody stood up for them, and he has wandered Beronay as a mercenary since. Tuff reassures him that he is safe with them now.
+- Althea reveals she has no memory from before she joined the Church of the Silent Lady, that she left almost immediately for Wilheim, and that this was around six months ago. Since she looks about 25, the party is shaken by the gap.
+- **The Imperial accident.** The closer they get to Solistaire the busier the road becomes, until a wagon-jam blocks it: a carriage bearing the banner of **[[House LaRoche]]**, the Imperial Family of [[Empire of Aloraxia|Aloraxia]], has thrown a wheel. Imperial Guard hold back the onlookers. Tuff and [[Precious]] offer to help, Althea following, and the captain lets them through; they have the wheel back on in minutes. The captain pays the goliaths, and Za'rek talks his way through the guards and convinces the captain that their strength comes from Pier's pastry breakfast, so the captain resolves to watch for Pier's new shop.
+- The carriage door opens and a man steps out: dark tanned skin, mid-length black hair, ornate robes, a lion-pelt cape and a golden coronet. He has a guardsman move Althea's hair from her neck, studies the red veins there, asks whether she is bound for Solistaire, and tells her to enjoy the festivities before leaving. Althea says she does not know him; the party are not convinced he does not know her.
+- **Gatehouse inspection.** At the walls of Solistaire the party register as the advance guard for Applesby's caravan, which is on the King's guest list, and are escorted to the barracks for inspection. The guards explain the city's laws, notably against drawing weapons unprovoked and using magic in forbidden ways. The inspection finds [[Joblin]] and the wolf pup in the wagon, and the bloodied Beronay armour looted from the bandits. Zeal convinces the sergeant that they killed bandits wearing it and brought it back to return to the Kingdom, and the sergeant fetches his captain.
+- **The job.** Captain **[[Sir Seesbury Halfbord]]** explains that platoons along the Aloraxia-Beronay road - the road the Aloraxian nobility are using for the Marriage Mart - have been hit in coordinated strikes, and that he cannot spare men from the city's security. He hires "Nestle" to hunt the bandit leaders and bring them to justice, with proof of the deed and a monetary reward. Precious talks him into a ball invitation as well: there are nine balls for the nine Gods, those of the Vulture King, Dusk Son and Silent Lady have already been held, and the Ball of the Earth Father is four days away. He grants one invitation to any ball they choose and recommends a barge on the River Solis, mentioning his name to the bargekeep.
+- **Applesby again.** Applesby's carriage arrives for its own inspection. Za'rek spots Pier's wagon passing and sends him a Message to meet at the cafe by the city gates. Reginald is delighted to find them in the city, confirms their payment will be sent to their accommodation, and offers a second job a week out: he has been invited, with his cousin the Count of Cuxton, to the Ball of the Martyress, and wants the party as his personal entourage. They agree on condition that he subsidises their outfits, and he agrees.
+- Asked about [[House LaRoche]], Reginald says one of the Princes of Aloraxia may have been invited, though he does not know which. He explains the instability: **[[Prince Rico LaRoche]]** was Archprince and heir to the Imperatrix as her nephew and closest relation, until the Imperatrix found her long-lost son, **Venus LaRoche**, who took the title, splitting the court into bickering factions. Rico appears to have accepted the position of junior Prince for now, but it remains a touchy subject.
+- **Shopping.** The party split up. Morrigan finds the barge, gives Seesbury's name to the Orc bargekeep, takes a room and finds Applesby's chest of payment inside. Althea buys a woollen turtleneck and a hooded piece to replace her holy attire. Precious tries Wizback Wang's Store of Wonders, cannot afford anything, then trades most of the Wilheim rubies at the Invulnerable Vagrant for a **[[Notable Items and Equipment#Barrier Coronet|Barrier Coronet]]**, and visits a magical pet shop whose stock she cannot yet afford, leaving with nothing.
+- Tuff and Zeal visit an armourer called The Scale Mail, where an Orc finds Zeal a pair of leather vambraces stitched with the sigil of the Royal House of Larimar. Tuff asks about enchanted shields and is sent to the Purple Dragon. Za'rek meets Pier at his new shop, still under renovation, tells him about the Aloraxian Prince and the pastry story, and Pier, ecstatic and a little confused, asks him to find out where the Prince is staying so he can send free samples. Their talk of Za'rek investing in the shop is deferred until they have the address.
+- At the Purple Dragon, the three meet the gravelly-voiced Blue Dragonborn shopkeep **[[Beb Lizardman]]**. Tuff looks at the enchanted shields coating the ceiling and finds the Repulsor Shield and Dragon Scale Shields both out of reach. Zeal is shown Flesh-Eater, a black blade with a molten pattern, then an enchanted scimitar made by a [[Stryxa Centenary]] student, and finally **[[Notable Items and Equipment#Motion-Weaver|Motion-Weaver]]**, an elven blade traded in by an indebted [[Sylvan Conclave]] noble, which he takes on a twelve-month payment plan at 20% interest. Za'rek passes over the staffs and buys a **[[Notable Items and Equipment#Wand of Detect Magic|Wand of Detect Magic]]** with his Wilheim valuables.
+- The party return to the barge to find Morrigan stretched out on the double bed, surrounded by gold coins, wearing a new silver necklace.
 
-## NPCs Encountered
-- [[Pier]] · [[Prince Rico LaRoche]] · [[Sir Seesbury Halfbord]] · [[Beb Lizardman]] · [[Reginald Applesby]]
+## NPCs Encountered / Mentioned
+- [[Pier]] · [[Braelex]] · [[Prince Rico LaRoche]] · [[Sir Seesbury Halfbord]] · [[Reginald Applesby]] · [[Beb Lizardman]] · the Orc bargekeep · the captain of the Imperial Guard
 
 ## Locations Visited
-- The road to [[Solistaire]] · [[Solistaire]]
+- The road to [[Solistaire]] · the [[Roadside Church of the Silent Lady]] · [[Solistaire]] · the barge on the River Solis
 
 ## Loot & Rewards
-- **Barrier Coronet**, **Motion-Weaver** (payment plan), **Wand of Detect Magic**, new vambraces.
+- [[Notable Items and Equipment#Barrier Coronet|Barrier Coronet]] (Precious, from the Invulnerable Vagrant).
+- [[Notable Items and Equipment#Motion-Weaver|Motion-Weaver]] (Zeal, twelve-month payment plan at 20% interest).
+- [[Notable Items and Equipment#Wand of Detect Magic|Wand of Detect Magic]] (Za'rek).
+- Leather vambraces with the sigil of the Royal House of Larimar (Zeal).
+- Applesby's payment in a chest at the barge.
+- A ball invitation, owed by Sir Seesbury Halfbord.
+- A cash reward from the Imperial Guard captain.
 
 ## Open Threads for Next Time
-- Why did Prince Rico LaRoche single out Althea?
-- What's actually in Althea's bag that Morrigan detected and hasn't mentioned?
+- Why did Prince Rico LaRoche single out Althea, and what does he know about the veins on her neck?
+- Who are the bandit leaders, and who is their "business partner"?
+- What was the something Za'rek was shown in the Underdark that made him run?

@@ -3,11 +3,12 @@ tags: [faction]
 ---
 
 > [!infobox]
-> **Name** | Church of the Martyress
-> ---|---
-> **Leader** | [[Aethswold Telemon]] *(Wilheim chapter)*
-> **Base** | [[Wilheim]] *(local chapter)*
-> **Goal** | Faith and charity work, per its public face
+> ###### Details
+> | Name | Church of the Martyress |
+> | ---- | ---- |
+> | Leader |  |
+> | Base | |
+> | Goal |  |
 
 ## Overview
 A church whose initiation rites for Acolytes are, in practice, brutal: ritualistic torture and self-flagellation intended to "strengthen faith," which in at least two known cases (**[[Morrigan]]** and **[[Harla]]**) produced the opposite effect. Morrigan lost an eye to the church during her own promotion ritual before leaving; Harla was radicalised by a cultist recruiter while enduring the same process and ultimately betrayed the church entirely.

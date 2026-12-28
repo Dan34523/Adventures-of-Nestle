@@ -1,22 +1,34 @@
----
-tags: [lore, mystery]
----
-
-
-The running "wait, what was that about?" list. Add a bullet the moment something feels *off* - you don't need to know why yet.
-
 ## Active
-- **[[The Angel Eye]]** - what is it, does Za'rek or Morrigan have one, and what does Lolth actually want it for?
-- **[[Morrigan]]'s missing eye** - denied being called an "Angel Eye," but reacted oddly to the question.
-- **The object in [[Althea]]'s bag** - [[Morrigan]] secretly detected strong magic here and never told anyone, including Althea.
-- **[[Althea]]'s missing memory** - nothing before joining the Church of the Silent Lady ~6 months ago, despite appearing to be around 25.
+- **[[The Angel Eye]]** - what does Lolth actually want it for?
+- **[[Morrigan]]'s third eye** - the Church of the Martyress took it from her forehead and left a hole she covers with a veiled headband ([[Session 02]]). She denied being called an "Angel Eye," but reacted oddly to the question.
+- **[[Althea]]'s Orb** - the object in her bag is an orb inscribed with arcane runes; one rune has a minute crack, and nothing happened when she touched it ([[Session 11]]). What is it, and what does the crack mean?
+- **[[Althea]]'s missing memory** - nothing before joining the Church of the Silent Lady ~6 months ago, despite appearing to be around 25. In [[Session 10]], Maggie asked whether, since Althea had seen "her little boy", Althea would "like to see hers"; the meaning is unknown.
 - **[[Prince Rico LaRoche]] and Althea** - why did he personally inspect the red veins on her neck and tell her to "enjoy the festivities"? Does he know who/what she is?
 - **The hooded Drow woman** at the [[Ruins of Morrowalk]] - teleported away rather than face [[Za'rek]] directly, answers to an unnamed "mistress." Connected to [[Lolth]]? The [[Cult of the Chroma Queen]]?
-- **Who really hired [[Tarhun Turneron]]?** - he says a "tall woman in Monk's robes"; the party assumed [[Precious]], but nobody's actually confirmed it with her.
-- **[[Prince Zircon]]** - missing heir to Beronay, the party's new active quest.
-- **The Brass Clan's "business partner"** - [[Sij]] mentioned the clan raided gold and slaves for an unnamed partner. Never identified before the clan's leadership died.
-- **The invisible figure** at the Fight of Nine ([[Session 09]]) - the accusers' ninth member, who only revealed himself at the very end of the fight. Just before the fight, a servant from the accusers' half whispered to the announcer, and a pouch was seen changing hands, probably a bribe for the invisible attacker. The moment the figure appeared and attacked, the announcer denounced the accusers and declared [[Reginald Applesby]] innocent of all charges, and the figure vanished again just as fast. Who is he, and what was that pouch really for?
+- **The shriek only [[Zeal Cross]] heard** - during the Woodland Tourney, before the Fight of Nine, a debilitating shriek brought him to his knees. Nobody else heard it, and nobody knows where it came from or why it was aimed at him. In [[Session 10]] he alone heard a psychic scream when he entered the back room of the run-down magic shop in [[Retranross]]; the two may be connected.
+- **Why [[Lord Glydin Seransandros]] wanted [[Precious]] dead** - he paid 60 gold to have the Fight of Nine's ninth member announced silently, and is upset she survived the fight. What she took from him is still unexplained.
+- **The fog over [[Retranross]]** - it arrived around three weeks before [[Session 09]] and has not lifted since. The cult priestess claimed it would lift if people let the colour of their Goddess into their hearts. In [[Session 10]] a large winged creature entered the water tunnel leaving fog, and a young green dragon erupted from the sewer water. In [[Session 11]] the town woke and the green dragon was killed, but the fog remained.
+- **The Drakma Fortress Ruins in [[Druseland]]** - a Greatwyrm emerged from the sea during [[Diopheosis and the Chroma Queen|Diopheosis]] and destroyed the fortress and the followers of the Fallen God known as the Knowing Mistress; the resettled population was later wiped out by plague ([[Session 11]]). Harla saw the ruin in her thoughts, and the benefactor wants something there.
+- **The court mages** - they have not been seen since the town woke. Their tower is locked, and their quarters show charred marks on the walls, melted ice and blast holes from a violent struggle ([[Session 11]]).
+- **The five-headed dragon in [[The Marquis of Retranross|the Marquis]]'s vision** - it demanded worship, and the more the Marquis resisted, the deeper he slept ([[Session 11]]). What was it, and why did resisting it only put him to sleep?
+- **Vorainier Mcopolus** - Archmage of Enchantment, who graduated over a century ago ([[Session 11]]). Is there a connection to [[Precious]] and the Mcopolus tribe?
+- **The horn** - the Prince's Lieutenant's horn makes the green dragon writhe involuntarily ([[Session 11]]). Where did he get it, and why does it affect the dragon?
+- **The children** - the pile of unconscious children in Maggie's chamber and the young blue Tiefling girl found in the crate are still unaccounted for.
+- **The bandits in the woods of [[Retranross]]** - the ones who cut down the trees across the road and ambushed the party. [[Wren]] recognised the gang they belonged to, but nobody has said who they are or who pays them.
+- **Bor'Xhas of Tier Breche** - the correspondent in the [[Wilheim Mine Dungeon]]'s study, discussing the ritual to create an [[The Angel Eye|Angel Eye]] with sacrifices and use it to revive the [[Diopheosis and the Chroma Queen|Chroma Queen]] ([[Session 02]]). Who they are, and whether the letters were ever answered, is unknown.
 
 ## Resolved
 - ~~What happened to [[Braelex]]'s baby?~~ - It was the corrupted Brass Dragon killed in the Wilheim dungeon ritual. Resolved emotionally in [[Session 07]].
 - ~~Who is Rodrick Brass?~~ - Bandit clan leader, and the man who destroyed the [[Cross Seekers]] and Zeal's village. Killed in [[Session 06]].
+- ~~The invisible figure at the Fight of Nine~~ - the accusers' ninth member, who appeared at the very end of the fight. [[Session 09]] explained the silent announcement: [[Lord Glydin Seransandros]] paid the announcer 60 gold to have the ninth member announced silently. His identity is not considered important.
+- ~~Where is [[Prince Zircon]]?~~ - found alive in the cells beneath the [[Retranross]] keep ([[Session 09]]), carried out in the party's Bag of Holding, and recovered from the tainted water in [[Session 11]]. He is safe in the keep.
+- ~~Where did [[Maggie]] go, and what was she doing with the children?~~ - found in a sewer chamber beneath a run-down magic shop, drawing a ritual to summon something from the Nine Hells with a pile of unconscious children against the wall. Killed by the party ([[Session 10]]). The dungeon children were returned to their families in [[Session 11]]; the children from her chamber are still unaccounted for.
+- ~~The young green dragon beneath [[Retranross]]~~ - it called Maggie "Mother" and was put to sleep in [[Session 10]]. In [[Session 11]] it followed Tarhun to the hag's cottage and was killed by [[Braelex]] and the party.
+- ~~The man on the [[Retranross]] keep's throne~~ - he was [[The Marquis of Retranross|the Marquis]], waking from the cult's enchantment. He restored his rule in [[Session 11]].
+- ~~Zircon's drowsiness~~ - the tainted water left him drowsy in [[Session 10]], but he recovered by [[Session 11]]. Wren's analysis showed the water purifying itself, and the party concluded the curse came from Maggie, not the dragon.
+- ~~The prince's lieutenant~~ - found dead in the hag's cottage explosion ([[Session 11]]). He blew the horn that made the green dragon writhe. Why he was preaching beside the cult is still unclear.
+- ~~The small booklet~~ - it was the shop owner's diary, read by [[Za'rek]] in [[Session 11]].
+- ~~Who tainted [[Retranross]]'s food and water?~~ - the curse in the water came from [[Maggie]], not the dragon, and the water is purifying itself ([[Session 11]]). The town woke when the Marquis did; the fog remains.
+- ~~What is an [[The Angel Eye|Angel Eye]]?~~ - magical superweapons created during [[Diopheosis and the Chroma Queen|Diopheosis]] that let mortals wield the power of the Gods. Most were destroyed in the Wizard War that followed, though [[Aethswold Telemon]] could not say none had survived ([[Session 03]]).
+- ~~The Undercommon warning in the mine~~ - one sentence on the blood-written support beams, in the Drow tongue: "Forgive the transgression into your sunless web, we will not dwell long" ([[Session 02]]). The cult knew whose domain it was working in, and the Abjuration Crystal was set there to keep [[Lolth]] out.
+- ~~The shop owner's diary~~ - closed; the party will not be following it up.

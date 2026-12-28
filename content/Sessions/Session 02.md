@@ -1,37 +1,45 @@
----
-tags: [session]
-session_number: 2
----
-
 # Session 02 - Into the Mine
 
 ## Quick Recap
-The party gears up, meets **[[Ria Nostakis]]**, and heads into the **[[Wilheim Mine Dungeon]]**, ultimately uncovering - and stopping - a ritual by the **[[Cult of the Chroma Queen]]** to corrupt a Brass Dragon.
+The party wakes in the pillow-wagon to an invitation from **[[Ria Nostakis]]** and heads into the **[[Wilheim Mine Dungeon]]**, ultimately uncovering - and stopping - a ritual by the **[[Cult of the Chroma Queen]]** to corrupt a Brass Dragon.
 
 ## Key Events
-- [[Morrigan]] and [[Althea]] meet **[[Ria Nostakis]]**, who asks them to rescue her master **[[Aethswold Telemon]]** and fellow Acolytes. [[Morrigan]] accepts a Bless blessing; [[Althea]] refuses hers.
-- Prep in town: gear trades at the blacksmith and armourer; [[Precious]] and [[Edgar Ilwyn]] grow closer.
-- Party enters via the Goatpass, ambushes the goblin guards at the entrance, and frees the prisoners including **[[Aethswold Telemon]]**.
-- Explore the dungeon's Main Corridor: the Crystal Room (Abjuration Crystal + 4 chests), the Armoury (finds **[[Notable Items and Equipment#Bracers of Well-Being|Bracers of Well-Being]]** and **[[Notable Items and Equipment#The Thunder Clappers|The Thunder Clappers]]**), and the Study (Diopheosis lore, correspondence about the **[[The Angel Eye|Angel Eye]]**).
-- Confront the High Cultist and **[[Harla]]** in the Final Cavern as they ritually hatch and corrupt a Brass Dragon (later revealed to be [[Braelex]]'s child). Kill the High Cultist and the dragon; Harla surrenders.
-- **The party spares Harla** after a debate, learning her backstory and the Abjuration Crystal's true purpose (blocking [[Lolth]]). She helps deactivate it, takes half the remaining treasure, and leaves.
+- **Morning in the Market Square.** The party wake in the pillow-wagon, Donkey licking [[Tuff]] awake. Castellan **[[Neander Tol]]** reports that the South Gate held but most of the mercenaries died defending it, and that the survivors were conscripted into the Townsguard, leaving the party to go into the dungeon alone.
+- **The invitation.** Neander brings an invitation from the Acolyte [[Ria Nostakis]] for [[Morrigan]] and [[Althea]], on behalf of a congregation that mentioned a holy person among the mercenaries and another who helped the town's neediest before the raid. Morrigan accepts; Althea joins reluctantly. The rest get the day to prepare.
+- **Ria's church.** Ria tells them her master, **[[Aethswold Telemon]]**, and two other Acolytes were taken in the raid, and that every Acolyte but her was killed. She asks the two to bring back what is left of them, so she may save what survived and mourn what was lost. In return she offers the Martyress's blessing: Morrigan stands before the altar, receives a prayer in Celestial and a Bless spell; Althea refuses, to Ria's surprise.
+- **Preparation.** [[Zeal Cross]] takes his daggers to an Orc blacksmith, is offered 6gp, fails to charm a better price and walks. Looking for a second trader he finds [[Tuff]] hunting a lost morningstar, and they visit the Dwarven armourer, whose stock was pilfered by the Townsguard overnight. Tuff trades his chainmail, his shield and Zeal's two daggers for a 200gp set of Splint Armour, dressed with Zeal's help, and the armourer's Goliath wife is delighted to meet another Goliath.
+- [[Za'rek]] finds [[Pier]]'s Patisserie wagon in the Market Square, unbridles the horse with Mage Hand, spooks it loose, warns Pier, and steals apple and lemon tarts from the wagon while Pier runs after it. Pier thanks him for the warning on the way past.
+- [[Precious]] goes looking for the dead goblins to loot and finds they have been moved; seeing townsguard carrying goblin-made shortswords, she gives up. Conscripted mercenaries recognise her and she flashes them, drawing their officer's attention. At the apothecary she meets **[[Edgar Elwyn]]**, earns a Potion of Healing from his hidden stash for defending the town, and sleeps with him.
+- **Setting out.** The party leave from the South Gate past a crowd of townsfolk and a Townsguard contingent that includes **[[Rob]]** in a lieutenant's uniform. Neander hands Morrigan a map of the area. An hour down the road Althea summons a wolf cub familiar; Zeal spots the Goatpass through the trees, and the cub confirms it as a shortcut within fifteen minutes before snuggling into Morrigan.
+- **The Goatpass.** Tuff carries Zeal on his shoulders through the brush, steps in a bear trap and later reopens it to carry along, and Zeal's branch snaps under him. Za'rek takes point and spots a covered spike pit in time for everyone to avoid it.
+- **The side entrance.** Three goblins sit around a campfire with tents and animal cages. The party attacks with complete surprise and kills them quickly, Tuff spending the bear trap. Loot: golden teeth, silver earrings and a set of keys, plus pigeon feathers for Za'rek. Behind a large tent Zeal finds mutilated Townsguard corpses, a pouch of gold and a rolled scroll he pockets unopened.
+- **The cells.** Muffled voices lead to a dugout with two cells, one full of townsfolk. An old human in ragged Martyress robes identifies himself as **[[Aethswold Telemon]]**, High Faithful of the local church, and begs to be freed. The Goliaths fail to bend the bars; Za'rek opens the cell with the keys. Telemon is visibly nervous of a Drow, so Za'rek summons an orb of magic to his face, lets him pray for his life, then releases it as harmless Dancing Lights and laughs. Telemon manages a joke about never understanding "Underdark humour".
+- Asked who sent them, Morrigan remembers Ria Nostakis. Aethswold says his other Acolyte, **[[Harla]]**, was taken and has not been seen since; the party agrees to look for her. [[Althea]] leads the survivors back to town and hands her wolf cub to Morrigan, so she can keep healing through the familiar from outside.
+- **The first cavern.** The entrance tunnel goes dark. On the support beams, writing in blood: Infernal words for Rebirth, Excess and a symbol for Evolution (Zeal), Celestial words for Sacrifice, Purification and Angel (Morrigan), and one sentence in Undercommon (Za'rek). A camp with a cold fireplace, a half-rotten pig on a spit and three tents holds one sleeping goblin, captured by Precious and Tuff and calmed into docility. The other tents give up silver, darts and a map of the dungeon.
+- Zeal finally unrolls his scroll: a Scroll of Comprehend Languages. Za'rek tries to gather salt and soot from the fireplace and the pig for it, and his robe billows both away. A false stone in the corridor fires a bladed bolt that grazes Za'rek and Precious.
+- **The main corridor.** Four rooms lead off it, with a collapsed cavern at the end. The left room holds a pulsing purple crystal behind a magic barrier and four chests against the far wall; the keys bounce off the barrier and the Mage Hand dissipates on contact. The top right room is an armoury of ornate sickles, ritual knives, robes, masks and goblin weapons, with one cabinet locked and magically warded against attack.
+- **The study.** Piles of papers reveal the divine war **[[Diopheosis and the Chroma Queen|Diopheosis]]**, the fallen **Chroma Queen** cast into the Abyss, and the **[[The Angel Eye|Angel Eye]]** superweapon that let mortals fell divine beings. Zeal finds correspondence between an unmarked sender and **Bor'Xhas** of Tier Breche, the Underdark arcane academy, about creating an Angel Eye with sacrifices and using it to return the Chroma Queen to life. Also Scrolls of Absorb Elements and Revivify. Zeal picks the locked cabinet: **[[Notable Items and Equipment#Bracers of Well-Being|Bracers of Well-Being]]**, an enchanted Great Axe and **[[Notable Items and Equipment#The Thunder Clappers|Thunder Clappers]]**.
+- **Interrupted.** Precious and Zeal hear three figures in the corridor: a large adult cultist, a younger one, and a stout Goblin Boss. The younger cultist is Harla, and she recognises them from Wilheim. The older man orders her to finish the ritual preparations and sets the Goblin Boss on the party.
+- **The final cavern.** The floor is a blood-drawn sigil with four unlit fireplaces at the cardinal points. The High Cultist floats a large brass egg into the centre and chants in Infernal; the fires light, the blood runs up the egg and into it, and a baby Brass Dragon hatches screaming. Harla melts a pile of gold behind her, and the molten metal runs into the egg and sets between the hatchling's scales as it grows to huge size, blood red with molten gold skin. The High Cultist brands its forehead with a green Dominate Monster.
+- The dragon's fire breath engulfs most of the party; Morrigan shields herself and the wolf cub, and Za'rek dodges the worst of it. The plan: Tuff and Precious take the dragon, everyone else breaks the High Cultist's control.
+- Tuff lands a Divine Smite with his Great Axe, empowered by the Thunder Clappers and healed by Althea through the familiar. Zeal's darts and Morrigan's Sorcerous Burst hit the High Cultist, who powers through and holds the dragon. He raises two zombies, which Za'rek incinerates, burning the cultist too; the control breaks and the dragon goes feral.
+- Precious evades its swipes and shatters bone with her bare hands, then breaks off and batters the High Cultist. Morrigan's Thunderclap trades with the man's own Thunderclap. Tuff cuts through the dragon's hind leg; Zeal carves Steel Eater into its front leg. The dragon turns on Harla and tears her arm off as she raises it to cast.
+- Precious beats the High Cultist to his knees while Za'rek freezes his robes in place. Zeal leaps onto the dragon's back and drives Steel Eater into its skull, killing it. Morrigan brings the enchanted Great Axe down on the kneeling High Cultist and takes his head in a single swing.
+- **Harla's case.** Bleeding out, Harla begs Tuff for her life and the party argues. She tells them she was an Acolyte ahead of the others in her initiation, subjected to ritual torture and self-flagellation until her faith broke; a visitor from the **[[Stryxa Centenary]]** spoke to her, described a Fallen God who would end all suffering in her cleansing flames, and she opened the gates from inside, was "captured" with Aethswold and another Acolyte, killed that Acolyte and joined the cult. She shows the scars and says she regrets none of it. Tuff and Zeal want her dead; Precious argues she surrendered and was coerced; Za'rek admits he would have done the same.
+- Morrigan asks how she came to the church. Harla was given to it as a baby; Morrigan reveals she was too, names the torture she knows, and hands over her Potion of Healing. Zeal relents and Tuff shrugs. Harla asks to see Morrigan's scars in return, and Morrigan lifts her veil: a gaping hole in her forehead where a third eye had been removed.
+- **The chests.** Harla offers the location of more treasure for half of it, and leads them back to the crystal room. The Abjuration Crystal guards the hoard and also blocks the influence of **[[Lolth]]**, who is territorial about her underground domain. Za'rek and Harla lift the crystal off its podium with Mage Hand. The walls rumble; Morrigan and Zeal fall behind as webs rise from the floor and hundreds of baby spiders crawl up their legs. Za'rek's Scroll of Dispel Magic disintegrates them.
+- **Parting.** Morrigan gives Harla the map of the area. Harla drags two chests away with her one good hand, prays she never sees them again, and leaves.
 
 ## NPCs Encountered
-- [[Ria Nostakis]] · [[Aethswold Telemon]] · [[Harla]] · The High Cultist *(killed)*
+- [[Ria Nostakis]] · [[Aethswold Telemon]] · [[Harla]] · [[Pier]] · [[Edgar Elwyn]] · The High Cultist *(killed)* · The Goblin Boss *(killed)*
 
 ## Locations Visited
 - [[Wilheim]] · [[Wilheim Mine Dungeon]]
 
 ## Loot & Rewards
 - [[Notable Items and Equipment#Bracers of Well-Being|Bracers of Well-Being]] (Morrigan)
-- [[Notable Items and Equipment#The Thunder Clappers|The Thunder Clappers]] (Tuff)
+- [[Notable Items and Equipment#The Thunder Clappers|The Thunder Clappers]]
 - An enchanted Great Axe
-- Scroll of Absorb Elements, Scroll of Revivify, Scroll of Comprehend Languages
-- Multiple chests of gold, silver, and gemstones (split with Harla)
-
-## Quotes & Moments
-> "Angels do walk amongst us." - Harla, on learning what Morrigan is.
-
-## Open Threads for Next Time
-- What was the [[The Angel Eye|Angel Eye]] correspondence really about?
-- What is [[Lolth]]'s stake in all this?
+- Scrolls of Absorb Elements, Revivify, Comprehend Languages and Dispel Magic
+- A Potion of Healing (Precious, from Edgar Elwyn)
+- Two chests of gold, silver and gemstones plus a potion, split with Harla

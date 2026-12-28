@@ -13,15 +13,15 @@ Welcome to the wiki. This is the front door - everything else links out from her
 - [[Mysteries and Plot Threads]] - the running list of "wait, what was that about?"
 
 ## The Party
-| Character                 | Player Note       | Page           |
-| ------------------------- | ----------------- | -------------- |
-| Za'rek                    | Drow Wizard       | [[Za'rek]]     |
-| Morrigan                  | Aasimar Sorceress | [[Morrigan]]   |
-| Zeal Cross                | Tiefling Rogue    | [[Zeal Cross]] |
-| Tuff                      | Goliath Paladin   | [[Tuff]]       |
-| Precious "Dart" Mcopolus  | Goliath Monk      | [[Precious]]   |
-| Althea                    | Human Warlock     | [[Althea]]     |
-| Apex ("The Badest Chief") | Tiefling Warlock  | [[Apex]]       |
+| Character                | Player Note       | Page           |
+| ------------------------ | ----------------- | -------------- |
+| Za'rek                   | Drow Wizard       | [[Za'rek]]     |
+| Morrigan                 | Aasimar Sorceress | [[Morrigan]]   |
+| Zeal Cross               | Tiefling Rogue    | [[Zeal Cross]] |
+| Tuff                     | Goliath Paladin   | [[Tuff]]       |
+| Precious "Dart" Mcopolus | Goliath Monk      | [[Precious]]   |
+| Althea                   | Human Warlock     | [[Althea]]     |
+
 
 ## Session Log
 - [[Session 01]] - The Hag's Mole burns; goblins raid Wilheim
@@ -32,5 +32,7 @@ Welcome to the wiki. This is the front door - everything else links out from her
 - [[Session 06]] - The Brass Clan wiped out; Braelex's disguise; Zeal's revenge
 - [[Session 07]] - Braelex's true form; the ball outfits
 - [[Session 08]] - The Masquerade Ball; Prince Zircon's disappearance
-- [[Session 09]] - The Fight of Nine
-
+- [[Session 08.5]] - The Fight of Nine
+- [[Session 09]] - To Retranross; Prince Zircon found
+- [[Session 10]] - The Hag Below Retranross
+- [[Session 11]] - The Demon and the Dragon

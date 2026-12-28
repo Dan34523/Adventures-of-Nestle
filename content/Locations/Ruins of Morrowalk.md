@@ -1,13 +1,14 @@
 ---
 tags: [location]
-region: Kingdom of Beronay
 ---
+
 > [!infobox]
-> **Name** | Ruins of Morrowalk
-> ---|---
-> **Type** | Ruined fortress, bandit hideout
-> **Region** | Hills off the Aloraxia-Beronay road
-> **Controlled By** | *Destroyed* - formerly [[The Brass Clan]]
+> ###### Details
+> | Name | Ruins of Morrowalk |
+> | ---- | ---- |
+> | Type | Ruined fortress, bandit hideout |
+> | Region | Hills off the Aloraxia-Beronay road |
+> | Controlled By | *Destroyed* - formerly [[The Brass Clan]] |
 
 ## Description
 A ruined fortress used as the main hideout of the ~40-strong **Brass Clan**, discovered with [[Biffbil Stew]]'s guidance. Contained an alewagon, a "goldhouse" holding prisoners (including a captured [[Zeal Cross]]), and a bunkhouse. Destroyed in the climactic battle of [[Session 06]]: the alewagon was poisoned and then blown up (Eldritch Blast + a fire Sorcerous Burst), the goldhouse prisoners freed, and both **[[Rodrick Brass]]** and his bandit mage killed in the ensuing courtyard fight.

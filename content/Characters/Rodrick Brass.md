@@ -1,14 +1,17 @@
 ---
 tags: [npc]
-status: deceased
-faction: The Brass Clan
 ---
 
 > [!infobox]
-> **Name** | Rodrick Brass
-> ---|---
-> **Role** | Leader, [[The Brass Clan]]
-> **Status** | **Deceased** - killed by [[Zeal Cross]], [[Session 06]]
+> ###### Details
+> | Name | Rodrick Brass |
+> | ---- | ---- |
+> | Gender | Male |
+> | Age |  |
+> | Race | Human |
+> | Location |  |
+> | Occupation | Bandit leader, [[The Brass Clan]] |
+> | Status | Dead - killed by [[Zeal Cross]] ([[Session 06]]) |
 
 ## Overview
 Large human bandit leader, identified by written orders found on his lieutenant's body. Recognised by Zeal at the [[Ruins of Morrowalk]] as a man involved in burning the [[Cross Seekers]]' village and killing/enslaving its people years earlier - including ripping the horns from tiefling victims.
