@@ -1,3 +1,186 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+@use "./base.scss";
+
+/* --- Draconis (Headings) --- */
+@font-face {
+  font-family: "Draconis";
+  src: url("./static/fonts/Draconis.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Draconis";
+  src: url("./static/fonts/Draconis Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Draconis";
+  src: url("./static/fonts/Draconis Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Draconis";
+  src: url("./static/fonts/Draconis Bold Italic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Bookerly (Body) --- */
+@font-face {
+  font-family: "Bookerly";
+  src: url("./static/fonts/Bookerly Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bookerly";
+  src: url("./static/fonts/Bookerly Light Italic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bookerly";
+  src: url("./static/fonts/Bookerly.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bookerly";
+  src: url("./static/fonts/Bookerly Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bookerly";
+  src: url("./static/fonts/Bookerly Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bookerly";
+  src: url("./static/fonts/Bookerly Bold Italic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Fira Code (Monospace / Code) --- */
+@font-face {
+  font-family: "Fira Code";
+  src: url("./static/fonts/FiraCode-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Code";
+  src: url("./static/fonts/FiraCode-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Code";
+  src: url("./static/fonts/FiraCode-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Code";
+  src: url("./static/fonts/FiraCode-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Code";
+  src: url("./static/fonts/FiraCode-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Override Quartz & ITS Theme Font Variables --- */
+:root {
+  --headerFont: "Draconis", serif !important;
+  --bodyFont: "Bookerly", serif !important;
+  --codeFont: "Fira Code", monospace !important;
+  --font-text-theme: "Bookerly", serif !important;
+  --font-interface-theme: "Bookerly", sans-serif !important;
+  --font-monospace-theme: "Fira Code", monospace !important;
+  --h1-font: "Draconis", serif !important;
+  --h2-font: "Draconis", serif !important;
+  --h3-font: "Draconis", serif !important;
+  --h4-font: "Draconis", serif !important;
+  --h5-font: "Draconis", serif !important;
+  --h6-font: "Draconis", serif !important;
+  --wotc-heading: rgb(193,67,67);   /* Classic D&D PHB Crimson */
+  --secondary: rgb(193,67,67); 
+  --wotc-gold: rgb(244,164,96);    /* PHB Gold Rule */
+  --tertiary: rgb(244,164,96); 
+}
+
+h1, .article-title {
+  font-family: "Draconis", serif !important;
+  font-size: 2.6rem !important;
+  line-height: 1.15 !important;
+  color: var(--wotc-heading) !important;
+  letter-spacing: 0.03em;
+}
+
+h2 {
+  font-family: "Draconis", serif !important;
+  font-size: 2rem !important;
+  line-height: 1.2 !important;
+  color: var(--wotc-gold) !important;
+  padding-bottom: 0.15rem;
+}
+
+h3 {
+  font-family: "Draconis", serif !important;
+  font-size: 1.65rem !important;
+  color: var(--wotc-heading) !important;
+}
+
+h4, h5, h6 {
+  font-family: "Draconis", serif !important;
+  font-size: 1.35rem !important;
+  color: var(--wotc-heading) !important;
+}
+
+/* Scale sidebar title to match Draconis */
+.page-title {
+  font-family: "Draconis", serif !important;
+  font-size: 2.1rem !important;
+  color: var(--wotc-heading) !important;
+}
+
+.folder-container div > a {
+    font-size: 1.3rem !important;
+}
